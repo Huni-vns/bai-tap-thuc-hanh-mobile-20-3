@@ -14,7 +14,7 @@ export default function App() {
       <Stack.Navigator screenOptions={{ headerShown: false }}>
         <Stack.Screen name="HomeTabs" component={Home} />
         <Stack.Screen name="Cart" component={Cart} />
-        <Stack.Screen name="ScanNew" component={ScanNew} />npx
+        <Stack.Screen name="ScanNew" component={ScanNew} />
         <Stack.Screen name="Payment" component={Payment} />
         <Stack.Screen name="Success" component={Success} />
       </Stack.Navigator>
